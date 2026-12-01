@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
   <title>CSVの列変換と照合の実例｜しゅうAI工房</title>
-  <meta name="description" content="先頭ゼロ付きIDを残し、CSVの列名・列順を見本に合わせる実例です。正常な例と、重複・空欄で保留になる例を試せます。個別対応はココナラで見積り相談。">
+  <meta name="description" content="先頭ゼロ付きIDを残し、CSVの列名・列順を合わせて元の値と照合する個人開発の実例です。合成データで正常な変換と、重複・空欄による保留を試せます。">
   <link rel="canonical" href="https://takeuchirikuto.github.io/app-policies/csv-demo/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
@@ -19,7 +19,7 @@
   <a class="skip-link" href="#demo">実例を試す部分へ</a>
   <header class="site-header wrap">
     <a class="brand" href="#top" aria-label="しゅうAI工房 ページ先頭"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>しゅうAI工房</span></a>
-    <nav aria-label="ページ内ナビゲーション"><a href="#service">個別対応について</a><a class="header-link" href="https://coconala.com/services/4547836" target="_blank" rel="noopener noreferrer">ココナラで相談</a></nav>
+    <nav aria-label="ページ内ナビゲーション"><a href="#demo">実例を試す</a><a class="header-link" href="#about">この実例について</a></nav>
   </header>
   <main id="top">
     <section class="hero wrap" aria-labelledby="hero-title">
@@ -27,7 +27,7 @@
         <p class="eyebrow">CSVの受け渡しを、確かめながら。</p>
         <h1 id="hero-title">そのID、<br><span>ゼロを残したまま。</span></h1>
         <p class="hero-intro">列の名前と順番を見本へ合わせて、<br class="desktop-break">元の値・件数と照合するところまで。</p>
-        <p class="hero-detail">「どんなCSVが届くの？」を、下の実例で試せます。</p>
+        <p class="hero-detail">合成データで、変換と照合の動作を試せます。</p>
         <a class="button primary" href="#demo">変換の実例を試す</a>
       </div>
       <div class="hero-example" aria-label="先頭ゼロ付きIDを文字のまま保持する例">
@@ -72,21 +72,20 @@
           <ul class="audit-list" id="audit-list"></ul>
           <ul class="error-list" id="error-list" hidden></ul>
         </div>
-        <p class="demo-footnote">この例では「管理IDは重複なし」「数量は空欄なし・0以上の整数」を確認条件にしています。実際の確認条件は、ご希望の仕様に合わせて事前に決めます。ExcelなどでCSVを開く際の自動変換には、別途注意が必要です。</p>
-        <noscript><p class="noscript">実例の操作にはJavaScriptが必要です。個別のCSV対応は、下のココナラのサービスページからご相談いただけます。</p></noscript>
+        <p class="demo-footnote">この例では「管理IDは重複なし」「数量は空欄なし・0以上の整数」を確認条件にしています。異なるデータには、別の確認条件が必要になる場合があります。ExcelなどでCSVを開く際の自動変換には、別途注意が必要です。</p>
+        <noscript><p class="noscript">実例の操作にはJavaScriptが必要です。ソースコードから変換と照合の処理を確認することもできます。</p></noscript>
       </div>
     </section>
 
-    <section class="service-section wrap" id="service" aria-labelledby="service-title">
-      <div class="service-copy"><p class="eyebrow">自分のCSVでも、相談できます</p><h2 id="service-title">見本はある。<br>でも、毎回の手直しが大変。</h2><p>入力CSVと希望する出力例を確認して、列の対応と照合条件を決めます。対応できる内容を見積りで確認してからのご購入です。</p><a class="text-link" href="https://coconala.com/blogs/5984216/860118" target="_blank" rel="noopener noreferrer">先頭ゼロ・列名・列順の確認ポイントを読む</a></div>
+    <section class="service-section wrap" id="about" aria-labelledby="about-title">
+      <div class="service-copy"><p class="eyebrow">この実例について</p><h2 id="about-title">変換のあとに、<br>元の値と突き合わせる。</h2><p>文字列を保持した列の対応付けと、変換後の照合を試す個人開発のプロジェクトです。正常な例と確認が必要な例を切り替えて、結果の違いを見ることができます。</p><a class="text-link" href="https://github.com/TakeuchiRikuto/app-policies/tree/main/csv-demo" target="_blank" rel="noopener noreferrer">ソースコードを見る</a></div>
       <div class="service-card">
-        <p class="service-name">CSVの列変換・照合記録</p><p class="price">7,500<span>円</span></p>
-        <dl class="service-terms"><div><dt>対応の範囲</dt><dd>入力1ファイル・1形式<br>1,000行／5MiB以内・出力5列まで</dd></div><div><dt>納期の目安</dt><dd>資料・仕様の確定後3日</dd></div><div><dt>ご依頼の前に</dt><dd>購入前の見積り相談が必須<br>受付は1件ずつ</dd></div></dl>
-        <a class="button primary service-cta" href="https://coconala.com/services/4547836" target="_blank" rel="noopener noreferrer">自分のCSVを相談する</a>
-        <p class="service-note">ココナラのサービスページを開きます。<br>個人情報を含む実データを、公開欄に貼らないでください。</p>
+        <p class="service-name">実装で確かめること</p>
+        <dl class="service-terms"><div><dt>元の値</dt><dd>先頭ゼロ・長いID・空欄を文字のまま保持</dd></div><div><dt>変換後の照合</dt><dd>指定した列順・件数・数量合計を確認</dd></div><div><dt>確認が必要な場合</dt><dd>以前の結果を消し、出力全体を保留</dd></div></dl>
+        <p class="service-note">外部へのデータ送信や保存は行いません。<br>このページには合成データだけを使用しています。</p>
       </div>
     </section>
   </main>
-  <footer class="wrap site-footer"><a class="brand footer-brand" href="#top">しゅうAI工房</a><p>このページは合成データを使った実例です。<br>ご相談・見積り・お取引はココナラ内で行います。</p></footer>
+  <footer class="wrap site-footer"><a class="brand footer-brand" href="#top">しゅうAI工房</a><p>合成データを使った個人開発の実例です。<br><a class="text-link" href="https://coconala.com/users/5984216" target="_blank" rel="noopener noreferrer">作者のプロフィール</a></p></footer>
 </body>
 </html>
